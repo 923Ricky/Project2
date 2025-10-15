@@ -1,12 +1,14 @@
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
-//int main()
+——week1
+    ——code
+//int main()          ——1                      #签到题
 //{
 //	printf("NO\n");
 //	return 0;
 //}
 
-//int main()
+//int main()          ——2                      #HelloWorld
 //{
 //	int input;
 //
@@ -36,8 +38,9 @@
 //}
 
 
-
-//struct GPIO//定义结构体
+——week2
+    ——code
+//struct GPIO//定义结构体        ——1                #GPIO缺省配置
 //{
 //	int GPIO_Speed;
 //}GPIO;//定义结构体变量
@@ -56,7 +59,8 @@
 //	return 0;
 //}
 
-//#ifndef I2C_DRIVER_H
+
+//#ifndef I2C_DRIVER_H            ——2               #软件模拟IIC       
 //#define I2C_DRIVER_H
 //
 //#include "RM.h"
